@@ -4,6 +4,8 @@ A 24/7 customer-support agent built on the **Claude API with tool use**. It answ
 
 Part of my portfolio: **[all 49 projects](https://github.com/artesuavee/portfolio)** · [live showcase](https://artesuavee.github.io/portfolio/)
 
+![Example session](demo.svg)
+
 ## The problem
 
 Support teams burn most of their time on the same five questions — delivery, returns, payment, warranty, "where is my order". A plain FAQ chatbot can't handle follow-ups, and an unconstrained LLM happily invents refund policies. The agent needs grounding in real company data plus a safe exit to a human.
